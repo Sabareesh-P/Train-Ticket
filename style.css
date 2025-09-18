@@ -1,0 +1,25 @@
+.body{
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh
+}
+.form{
+      text-align: center;
+
+      
+}
+.one{
+    box-align: center;
+    justify-content: center;
+    align-items: center;
+      border-radius: 40px;
+      margin: 10%; 
+      padding: 50px;
+      width: 30%;     
+      background-image: url(form.png);
+      background-size: cover;
+      justify-content: center;
+      align-items: center
+}
